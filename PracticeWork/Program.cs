@@ -7,7 +7,7 @@ namespace PracticeWork
     internal class Program
     {
         static void Main(string[] args) { 
-        ////
+        ///////////
             Dictionary<string, Shape> shapes = new Dictionary<string, Shape>();
             Rectangle r = new Rectangle(5, 2, Shape.ShapeColor.Red);
             Triangle t = new Triangle(3, 5, 7, Shape.ShapeColor.Black);
